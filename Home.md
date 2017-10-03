@@ -1,8 +1,20 @@
-Welcome to the psychic-spoon wiki!
+Gratam ad psychic-spoon wiki!
 
-There is nothing in this project, except, well, addition.
-Here's the code:
+Nihil in hoc project, nisi bene, etiam.
+Hic est codice:
 
 ```c++
-//Will be pasted soon.
+#include <iostream>
+using namespace std;
+
+int main() {
+  int no, nt;
+  cout << "Number 1: ";
+  cin >> no;
+  cout << "Number 2: ";
+  cin >> nt;
+  cout << "Sum: " << no + nt << ".\n";
+}
 ```
+
+Nos paenitet nos Latine malum mihi!
